@@ -50,7 +50,17 @@ Visual Basic fue desarrollado por Alan Cooper para Microsoft. Este lenguaje de p
 
 **MAS LENGUAJES: Computación. Internet. Arquitectura cliente servidor. HTTP (Hypertext Transfer Protocol). HTML (Hypertext Markup Language). WWW (World Wide Web). Javascript. Visual Basic. CSS (Cascading Style Sheets). Applets de Java. CGI (Common Gateway Inteface). ASP (Active Server Pages). PHP. SQL (Structured Query Language). Webby Awards**
 
-### 4. Requisitos minimos de un ordenador para instalar Ubuntu Server versiones 9, 10, 12, 14
+### 4. Requisitos minimos de un ordenador para instalar Ubuntu Server versiones 6, 9, 10, 12, 14
 
-**Version 12**
+**Version6**
+
+![version6](http://grabilla.com/0510e-00a02396-12b1-49b4-aa9d-ef8e56939720.html)
+
+**Version 9,10,12**
+
 ![version12](http://grabilla.com/0510e-b7cb2501-f58e-461e-8cf0-98910253dc7e.png)
+
+**Version 14**
+
+![version14](http://grabilla.com/0510e-3ad7f372-668c-483a-896b-df011a95d4dc.png)
+
