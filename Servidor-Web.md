@@ -54,7 +54,7 @@ Visual Basic fue desarrollado por Alan Cooper para Microsoft. Este lenguaje de p
 
 **Version6**
 
-![version6](http://grabilla.com/0510e-00a02396-12b1-49b4-aa9d-ef8e56939720.html)
+![version6](http://grabilla.com/0510e-00a02396-12b1-49b4-aa9d-ef8e56939720.png)
 
 **Version 9,10,12**
 
