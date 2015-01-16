@@ -2,14 +2,34 @@ Vamos a crear un servidor con apache en una maquina virtual con ubuntu linux. Si
 
 Explicacion modo puente o bridge: quiere decir que utiliza la tarjeta de red wifi o la red. 
 
-#refrescar listado de paquetes
+*refrescar listado de paquetes
 sudo apt-get update
 
-#actualizar paquetes
+*actualizar paquetes
 sudo apt-get upgrade
 
-#instalar apache
+*instalar apache
 sudo apt-get install apache2
 
-#ifconfig
+*visualizar la IP del equipo
+ifconfig
+
+*MAS COMANDOS LINUX
+
+*instalar un programa
+apt-get install
+
+*editor de texto
+nano
+
+*listar fichero
+ls
+
+*borrar un directorio
+rmdir
+
+*crear un directorio
+mkdir
+
+
 
