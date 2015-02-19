@@ -21,4 +21,6 @@ Si ponemos en form el servidor el siguiente texto, cuando un usuario quiere entr
 ![creacion pag  de procesa_datos](http://grabilla.com/05213-ed1375da-99a3-4e3c-b8ed-38909372c7aa.png)
 ![procesa datos](http://grabilla.com/05213-4f48db64-58d0-4111-ae3c-754f9c5d0996.html)
 
+Para poner fecha y hora 
+
 ![fecha y hora](http://grabilla.com/05213-ce93be37-7750-4f35-bdb9-64f268fa2004.png)
